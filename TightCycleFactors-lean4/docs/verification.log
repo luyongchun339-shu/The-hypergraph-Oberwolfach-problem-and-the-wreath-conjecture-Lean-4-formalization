@@ -1,0 +1,523 @@
+✔ [4596/4770] Built TightCycleFactors.Basic (916ms)
+✔ [4637/4770] Built TightCycleFactors.PermCount (1.0s)
+✔ [4638/4770] Built TightCycleFactors.Section2Statements (1.3s)
+✔ [4640/4770] Built TightCycleFactors.FinProb (1.4s)
+✔ [4648/4770] Built TightCycleFactors.Greedy (2.7s)
+✔ [4649/4770] Built TightCycleFactors.Design (1.5s)
+✔ [4650/4784] Built TightCycleFactors.Lemmas (1.4s)
+✔ [4658/4784] Built TightCycleFactors.Section6Bias (1.7s)
+✔ [4659/4784] Built TightCycleFactors.FinProbTools (1.2s)
+✔ [4660/4784] Built TightCycleFactors.StageSparseEvents (1.4s)
+✔ [4661/4784] Built TightCycleFactors.Section9 (1.3s)
+✔ [4662/4784] Built TightCycleFactors.Section4Random (2.8s)
+✔ [4663/4784] Built TightCycleFactors.Section5Units (1.6s)
+✔ [4664/4784] Built TightCycleFactors.Section5Grid (1.7s)
+✔ [4665/4786] Built TightCycleFactors.Statements (991ms)
+✔ [4666/4786] Built TightCycleFactors.Wreath (1.2s)
+✔ [4681/4786] Built TightCycleFactors.Exchange (2.1s)
+✔ [4682/4786] Built TightCycleFactors.Section5Frame (1.5s)
+✔ [4686/4788] Built TightCycleFactors.StageSparse (1.6s)
+✔ [4691/4788] Built TightCycleFactors.Section5Design (2.5s)
+✔ [4692/4788] Built TightCycleFactors.Section8b (1.8s)
+✔ [4693/4788] Built TightCycleFactors.Section5Choices (2.9s)
+✔ [4694/4788] Built TightCycleFactors.Section7a (1.9s)
+✔ [4695/4788] Built TightCycleFactors.Section7b (2.7s)
+✔ [4696/4788] Built TightCycleFactors.Section6Numeric (9.1s)
+✔ [4697/4788] Built TightCycleFactors.Section8a (1.8s)
+✔ [4699/4788] Built TightCycleFactors.Section1 (1.1s)
+✔ [4700/4788] Built TightCycleFactors.Consequences (1.5s)
+✔ [4703/4788] Built TightCycleFactors.Section3 (2.4s)
+✔ [4716/4788] Built TightCycleFactors.Section6Swaps (1.8s)
+✔ [4717/4788] Built TightCycleFactors.Section5Row (1.2s)
+✔ [4718/4788] Built TightCycleFactors.StageSparseDesign (1.3s)
+✔ [4719/4788] Built TightCycleFactors.Section4Design (1.7s)
+✔ [4726/4788] Built TightCycleFactors.Section1Example (1.6s)
+✔ [4727/4788] Built TightCycleFactors.Section5Conditions (2.5s)
+✔ [4729/4792] Built TightCycleFactors.Section8c (2.4s)
+✔ [4735/4792] Built TightCycleFactors.Section4Assembly (1.9s)
+✔ [4737/4810] Built TightCycleFactors.Section5Filling (2.0s)
+✔ [4899/5016] Built TightCycleFactors.Section4Span (2.8s)
+✔ [4956/5016] Built TightCycleFactors.Section4Count (1.7s)
+✔ [4964/5060] Built TightCycleFactors.Section4 (1.5s)
+✔ [5248/5376] Built TightCycleFactors.StageSwap (2.0s)
+✔ [5968/6098] Built TightCycleFactors.Section4Conditions (1.0s)
+✔ [6206/6392] Built TightCycleFactors.Section5Setup (6.4s)
+✔ [6697/6915] Built TightCycleFactors.StageCut (2.1s)
+✔ [6698/6915] Built TightCycleFactors.Section4Assign (1.5s)
+✔ [6705/6915] Built TightCycleFactors.Marking (1.5s)
+✔ [6710/6915] Built TightCycleFactors.Completion (2.0s)
+✔ [6713/6915] Built TightCycleFactors.PackingTesters (1.5s)
+✔ [6716/6915] Built TightCycleFactors.CompletionCount (1.8s)
+✔ [6718/6915] Built TightCycleFactors.KBase (1.5s)
+✔ [6719/6915] Built TightCycleFactors.StageSlot (1.3s)
+✔ [6720/6915] Built TightCycleFactors.Section4Outcome (1.9s)
+✔ [6726/6915] Built TightCycleFactors.CompletionBoost (1.3s)
+✔ [6728/6915] Built TightCycleFactors.BoundedDifferences (1.8s)
+✔ [6729/6915] Built TightCycleFactors.CompletionSelection (1.3s)
+✔ [6730/6915] Built TightCycleFactors.KExtStep (1.5s)
+✔ [6731/6915] Built TightCycleFactors.KLabels (1.4s)
+✔ [6732/6915] Built TightCycleFactors.KCount (1.5s)
+✔ [6737/6915] Built TightCycleFactors.KOrbit (1.4s)
+✔ [6742/6915] Built TightCycleFactors.StageSpan (1.7s)
+✔ [6743/6915] Built TightCycleFactors.PackingDense (4.4s)
+✔ [6744/6915] Built TightCycleFactors.CompletionStability (1.9s)
+✔ [6745/6915] Built TightCycleFactors.CompletionMean (1.9s)
+✔ [6746/6915] Built TightCycleFactors.Section4Params (3.7s)
+✔ [6747/6915] Built TightCycleFactors.CompletionUnion (1.5s)
+✔ [6756/6915] Built TightCycleFactors.KExtCount (1.6s)
+✔ [6758/6915] Built TightCycleFactors.KSpan (1.3s)
+✔ [6759/6915] Built TightCycleFactors.KOrbitAtoms (1.2s)
+✔ [6760/6915] Built TightCycleFactors.KWeights (1.6s)
+✔ [6761/6915] Built TightCycleFactors.StageLineAnchor (1.4s)
+✔ [6762/6915] Built TightCycleFactors.PackingRandom (1.8s)
+✔ [6763/6915] Built TightCycleFactors.CompletionWeights (1.8s)
+✔ [6766/6915] Built TightCycleFactors.RandomTests (1.0s)
+✔ [6774/6915] Built TightCycleFactors.Section5Stage2 (2.1s)
+✔ [6775/6915] Built TightCycleFactors.KExt (1.4s)
+✔ [6779/6915] Built TightCycleFactors.KAtoms (1.3s)
+✔ [6782/6915] Built TightCycleFactors.StageLineCore (1.7s)
+✔ [6783/6915] Built TightCycleFactors.Section5Trial (1.9s)
+✔ [6787/6915] Built TightCycleFactors.Packing (2.1s)
+✔ [6791/6915] Built TightCycleFactors.KRegular (1.8s)
+✔ [6793/6915] Built TightCycleFactors.StageLine (1.4s)
+✔ [6794/6915] Built TightCycleFactors.Section4Proof (5.9s)
+✔ [6797/6915] Built TightCycleFactors.KProof (1.3s)
+✔ [6799/6915] Built TightCycleFactors.Section6Balance (3.3s)
+✔ [6801/6915] Built TightCycleFactors.Concentration (2.6s)
+✔ [6803/6915] Built TightCycleFactors.CompletionExtension (2.0s)
+✔ [6805/6915] Built TightCycleFactors.StageNomination (2.2s)
+✔ [6807/6915] Built TightCycleFactors.StagePriority (2.3s)
+✔ [6809/6915] Built TightCycleFactors.Section6Law (3.6s)
+✔ [6811/6915] Built TightCycleFactors.StageAdjustment (1.4s)
+✔ [6813/6915] Built TightCycleFactors.CompletionProof (1.6s)
+✔ [6815/6915] Built TightCycleFactors.StageThinCount (1.5s)
+✔ [6817/6915] Built TightCycleFactors.StageThinLaw (1.3s)
+✔ [6819/6915] Built TightCycleFactors.Section6Exc (2.9s)
+✔ [6821/6915] Built TightCycleFactors.StageThinRound (1.4s)
+✔ [6823/6915] Built TightCycleFactors.StageExcProcess (1.2s)
+✔ [6825/6915] Built TightCycleFactors.Section6Mass (2.1s)
+✔ [6827/6915] Built TightCycleFactors.StageExcStep (1.1s)
+✔ [6829/6915] Built TightCycleFactors.StagePlacements (1.3s)
+✔ [6831/6915] Built TightCycleFactors.StageExcEvents (1.1s)
+✔ [6833/6915] Built TightCycleFactors.StageExcMarks (1.2s)
+✔ [6835/6915] Built TightCycleFactors.StageInternal (1.8s)
+✔ [6837/6915] Built TightCycleFactors.StageExcRun (1.4s)
+✔ [6839/6915] Built TightCycleFactors.StageMass (1.2s)
+✔ [6841/6915] Built TightCycleFactors.StageTotalMass (5.0s)
+✔ [6843/6915] Built TightCycleFactors.StageComparison (2.5s)
+✔ [6845/6915] Built TightCycleFactors.StageCompareAux (1.2s)
+✔ [6847/6915] Built TightCycleFactors.StageRecoverMatch (1.4s)
+✔ [6849/6915] Built TightCycleFactors.StageCompareIncidence (1.2s)
+✔ [6851/6915] Built TightCycleFactors.StageRecoverPiece (1.2s)
+✔ [6853/6915] Built TightCycleFactors.StageCompareDegree (1.2s)
+✔ [6855/6915] Built TightCycleFactors.StageWeightTypes (1.3s)
+✔ [6857/6915] Built TightCycleFactors.StageRecoverTrial (1.6s)
+✔ [6859/6915] Built TightCycleFactors.StageWeightMass (1.3s)
+✔ [6861/6915] Built TightCycleFactors.StageRecover (1.1s)
+✔ [6863/6915] Built TightCycleFactors.StageWeightForms (1.1s)
+✔ [6865/6915] Built TightCycleFactors.StageExcRows (1.1s)
+✔ [6867/6915] Built TightCycleFactors.StageRecoverAssembly (1.4s)
+✔ [6869/6915] Built TightCycleFactors.StageWeightLaw (1.5s)
+✔ [6871/6915] Built TightCycleFactors.StageRecoverGoal (1.1s)
+✔ [6873/6915] Built TightCycleFactors.StageExc (1.2s)
+✔ [6875/6915] Built TightCycleFactors.StageWeightAux (1.2s)
+✔ [6877/6915] Built TightCycleFactors.StageRecoverTransport (1.4s)
+✔ [6879/6915] Built TightCycleFactors.StageWeight (1.4s)
+✔ [6881/6915] Built TightCycleFactors.StageThinSlots (2.4s)
+✔ [6883/6915] Built TightCycleFactors.StageExcAssemble (1.7s)
+✔ [6885/6915] Built TightCycleFactors.StageThinTrial (1.7s)
+✔ [6887/6915] Built TightCycleFactors.StageThinBound (1.9s)
+✔ [6889/6915] Built TightCycleFactors.StageRecoverRows (2.9s)
+✔ [6891/6915] Built TightCycleFactors.StageThinPerturb (1.7s)
+✔ [6893/6915] Built TightCycleFactors.StageThinRates (2.2s)
+✔ [6895/6915] Built TightCycleFactors.StageRecoverParams (2.8s)
+✔ [6897/6915] Built TightCycleFactors.StageThinPack (1.3s)
+✔ [6899/6915] Built TightCycleFactors.StageThinSetting (1.5s)
+✔ [6901/6915] Built TightCycleFactors.StageThinChoose (1.7s)
+✔ [6903/6915] Built TightCycleFactors.StageThinFamily (1.7s)
+✔ [6905/6915] Built TightCycleFactors.StageRecoverSetup (1.4s)
+✔ [6907/6915] Built TightCycleFactors.StageFinal (1.6s)
+✔ [6909/6915] Built TightCycleFactors.Open (1.2s)
+✔ [6911/6915] Built TightCycleFactors.Main (1.0s)
+✔ [6913/6915] Built TightCycleFactors (1.1s)
+Build completed successfully (6915 jobs).
+Checked 142 modules and 4950 declarations (3904 theorem declarations, including generated ones).
+TCF.lemma_9_3 (hK : Keevash_Theorem) : Design.Lemma_9_3
+TCF.lemma_3_2 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Lemma_3_2
+TCF.theorem_1_2 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Theorem_1_2
+TCF.theorem_1_1 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Theorem_1_1
+TCF.corollary_1_3 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) (hRRS : RRS_Theorem) : Corollary_1_3
+'TCF.theorem_1_2_of_lemmas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.lemma_3_1_of_tools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.section4Construction_of_tools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.lemma_3_1_of_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.exists_reserved_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.randomHostSetting_T4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.auxExtension_T4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.decodeInjective_T4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.weightCondition_T4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.isRandomSubgraph_XS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.isRandomSubgraph_XL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.isRandomSelection_sel4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.construction_of_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.param_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.assign_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.rho_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.exists_biased_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.expWin_epsT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.expWin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.bdWin_bias_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.bdWin_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.excWin_bias_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.excWin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.intWin_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.prob_bwLet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.slot_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.slot_mass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.word_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.NT_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.NT_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.epsT_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.abs_epsT_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_Dfun_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.abs_Dfun_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.expWin_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.bdWin_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_fillP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.main_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.bd_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.exists_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.swap_eq_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.rep_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_bias_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_fills_biasW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_bias_window_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_bias_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.sum_bias_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.card_window_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.card_window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section6.card_free_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.PermCount.card_perm_extending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.PermCount.card_perm_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.PermCount.card_fill_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.sum_prod_mul_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_slot_triples_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.bwTgt_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.zOf_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.zOf_mem_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.winCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.row_unif_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.row_bd_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.upos_mem_uwin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.uwin_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.sum_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.card_bdEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.disjoint_ancSrc_of_notMem_bdEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.segSys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.edge_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.bwin_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.excWin_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.card_excVerts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.sum_letters_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.sum_bias_word_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.auxExtension_T5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.decodeInjective_T5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.haux5_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.M2_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.req_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_encodings_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.dec5_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.dec5_bE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.possible_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.mem_pEdges_mkPl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.placement_eq_mkPl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.HasCol.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.col5_eq_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_cl5_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_cl5_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.stage2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.exists_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.M1_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.M2_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.qRow_marked_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.mslot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.le_mslot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.exists_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.exists_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Cof_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.exists_reserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.dOf_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.dOf_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_excVerts_rowUnits_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.rowUnits_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.rowMarked_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.unitsLen_unitLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.edges_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.cycEdges_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.upos_ulen_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.upos_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.UnitData.card_excVerts_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Distr.start_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Distr.next_bijOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.isUnit_bsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.existsUnique_unitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.slotAnchors_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_slotRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_pools_not_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.card_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.FinProb.coord_events_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.FinProb.coord_tests_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.FinProb.μ_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.FinProb.iIndepFun_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.integerSpan_host4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.swap_mem_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.hasFactorDecomposition_of_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section4.isCopy_union_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.theorem_1_1_of_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.corollary_1_3_of_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.proposition_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.proposition_1_4_of_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Exchange.lemma_2_3_i_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Exchange.lemma_2_3_i_ii_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Exchange.lemma_2_3_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Greedy.sum_seqProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Greedy.lemma_2_5_quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Greedy.lemma_2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.wN_eq_one_div_M₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.example_no_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.ExampleFU.isDecomposition_FU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.ExampleFU.example_F2d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.ExampleFU.example_F2d_no_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.admissible_of_hasFactorDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.minCodegree_add_maxCodegree_kCompl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Admissible.k_mul_M₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.TightCycleFactor.isRegular_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.TightCycleFactor.card_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.isWreathFamily_cycEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.IsWreath.degree_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.IsWreath.isRegular_one_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.wreathEdges_eq_cycEdges_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.cycEdges_succ_eq_powersetCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.bailey_stevens_of_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.ehard_joos_of_theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.decomposition_into_copies_of_theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.admissible_prop_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.no_decomposition_of_blocked_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.exists_good_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.exists_blocking_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.prop14Construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.proposition_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_4_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_4_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_4_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Marking.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Marking.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.FinProb.bounded_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Packing.random_typical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.Completion.two_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.Completion.extension_whp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.Completion.weights_whp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.wordMass_bE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.placementMass_pE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.placementMass_bE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.placementMass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.sum_placementMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.mass_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Sparse.sparse_design' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.swap_mem_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.slot_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.main_family_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.integerSpan_by_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.comparison_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.comparison_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.comparison_slotCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.integerSpan_of_filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.nomination_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.nomination_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Priority.adjustment_whp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.slot_adjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCF.lemma_2_1 (hEJ : EhardJoos_Theorem) : Lemma_2_1
+TCF.lemma_2_2 (hK : Keevash_Theorem) : Design.Lemma_2_2
+TCF.lemma_3_1 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Lemma_3_1
+TCF.theorem_1_2 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Theorem_1_2
+TCF.theorem_1_1 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Theorem_1_1
+TCF.corollary_1_3 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) (hRRS : RRS_Theorem) : Corollary_1_3
+TCF.bailey_stevens (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) (k : ℕ) :
+  3 ≤ k →
+    ∃ n₀,
+      ∀ (V : Type) [inst : Fintype V] [inst_1 : DecidableEq V],
+        n₀ ≤ Fintype.card V → Admissible k (Fintype.card V) → HasTightHamiltonDecomposition k (completeKGraph k V)
+'TCF.Packing.lemma_2_1_of_tools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_2_of_lemma_9_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.corollary_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.bailey_stevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCF.lemma_9_3 (hK : Keevash_Theorem) : Design.Lemma_9_3
+'TCF.lemma_9_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.TemplateSystem.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.TemplateSystem.padded_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.TemplateSystem.kExtendable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Design.TemplateSystem.recover_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+TCF.lemma_3_2 (hEJ : EhardJoos_Theorem) (hK : Keevash_Theorem) : Lemma_3_2
+'TCF.lemma_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.lemma_3_2_of_finalStage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Thin.finalStage_of_tools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Thin.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Thin.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Thin.choose_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.Thin.setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.sparse_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.hasFactorDecomposition_of_T5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.integerSpan_after_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TCF.Section5.weightCondition_T5' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ LEAN_NUM_THREADS=2 lake env leanchecker --verbose TightCycleFactors
+replaying TightCycleFactors.Consequences
+replaying TightCycleFactors.StageCompareAux
+replaying TightCycleFactors.StageCut
+replaying TightCycleFactors.StageThinBound
+replaying TightCycleFactors.KWeights
+replaying TightCycleFactors.KExtStep
+replaying TightCycleFactors.Section7a
+replaying TightCycleFactors.KBase
+replaying TightCycleFactors.BoundedDifferences
+replaying TightCycleFactors.Section5Trial
+replaying TightCycleFactors.Section1Example
+replaying TightCycleFactors.Section2Statements
+replaying TightCycleFactors.StageRecoverParams
+replaying TightCycleFactors.StageWeightForms
+replaying TightCycleFactors.FinProbTools
+replaying TightCycleFactors.Concentration
+replaying TightCycleFactors.KExtCount
+replaying TightCycleFactors.StageNomination
+replaying TightCycleFactors.StageRecoverAssembly
+replaying TightCycleFactors.Wreath
+replaying TightCycleFactors.StageRecoverGoal
+replaying TightCycleFactors.StageSpan
+replaying TightCycleFactors.StageCompareIncidence
+replaying TightCycleFactors.Section4Assign
+replaying TightCycleFactors.StageExcEvents
+replaying TightCycleFactors.Section6Mass
+replaying TightCycleFactors.CompletionExtension
+replaying TightCycleFactors.Section5Filling
+replaying TightCycleFactors.Section4Random
+replaying TightCycleFactors.Section9
+replaying TightCycleFactors.StageThinRates
+replaying TightCycleFactors.CompletionWeights
+replaying TightCycleFactors.Section6Balance
+replaying TightCycleFactors.Section4Span
+replaying TightCycleFactors.StageRecoverRows
+replaying TightCycleFactors.StageThinTrial
+replaying TightCycleFactors.Marking
+replaying TightCycleFactors.StageWeightMass
+replaying TightCycleFactors.Section7b
+replaying TightCycleFactors.RandomTests
+replaying TightCycleFactors.StageExcMarks
+replaying TightCycleFactors.StageLineAnchor
+replaying TightCycleFactors.Section4Params
+replaying TightCycleFactors.StageInternal
+replaying TightCycleFactors.StageExcRun
+replaying TightCycleFactors.Section4Proof
+replaying TightCycleFactors.CompletionStability
+replaying TightCycleFactors.StageRecoverMatch
+replaying TightCycleFactors.Section5Row
+replaying TightCycleFactors.Section4Count
+replaying TightCycleFactors.StageRecover
+replaying TightCycleFactors.StageLineCore
+replaying TightCycleFactors.Packing
+replaying TightCycleFactors.PackingDense
+replaying TightCycleFactors.StageThinPack
+replaying TightCycleFactors.StageCompareDegree
+replaying TightCycleFactors.StageSlot
+replaying TightCycleFactors.Section5Design
+replaying TightCycleFactors.StageThinSlots
+replaying TightCycleFactors.Section5Units
+replaying TightCycleFactors.PermCount
+replaying TightCycleFactors.StageRecoverTrial
+replaying TightCycleFactors.StageRecoverPiece
+replaying TightCycleFactors.StagePriority
+replaying TightCycleFactors.StageExcRows
+replaying TightCycleFactors.Statements
+replaying TightCycleFactors.StageAdjustment
+replaying TightCycleFactors.CompletionSelection
+replaying TightCycleFactors.StageComparison
+replaying TightCycleFactors.Lemmas
+replaying TightCycleFactors.Open
+replaying TightCycleFactors.KProof
+replaying TightCycleFactors.Section4Assembly
+replaying TightCycleFactors.Section4
+replaying TightCycleFactors.CompletionMean
+replaying TightCycleFactors.Basic
+replaying TightCycleFactors.CompletionUnion
+replaying TightCycleFactors.KLabels
+replaying TightCycleFactors.CompletionProof
+replaying TightCycleFactors.Section5Grid
+replaying TightCycleFactors.CompletionBoost
+replaying TightCycleFactors.CompletionCount
+replaying TightCycleFactors.PackingRandom
+replaying TightCycleFactors.Section6Exc
+replaying TightCycleFactors.Section6Numeric
+replaying TightCycleFactors.Section6Bias
+replaying TightCycleFactors.Greedy
+replaying TightCycleFactors.Section4Outcome
+replaying TightCycleFactors.Section5Choices
+replaying TightCycleFactors.StageMass
+replaying TightCycleFactors.KCount
+replaying TightCycleFactors.KAtoms
+replaying TightCycleFactors.Section8a
+replaying TightCycleFactors.KRegular
+replaying TightCycleFactors.StageThinSetting
+replaying TightCycleFactors.Section6Law
+replaying TightCycleFactors.Section5Setup
+replaying TightCycleFactors.StageRecoverTransport
+replaying TightCycleFactors.Section5Conditions
+replaying TightCycleFactors.StageSparseEvents
+replaying TightCycleFactors.StageWeightAux
+replaying TightCycleFactors.StageWeight
+replaying TightCycleFactors.Section6Swaps
+replaying TightCycleFactors.Section8c
+replaying TightCycleFactors.StageFinal
+replaying TightCycleFactors.StageThinCount
+replaying TightCycleFactors.StageThinChoose
+replaying TightCycleFactors.StageTotalMass
+replaying TightCycleFactors.StageExcProcess
+replaying TightCycleFactors.StageThinLaw
+replaying TightCycleFactors.PackingTesters
+replaying TightCycleFactors.StageExc
+replaying TightCycleFactors.Section4Design
+replaying TightCycleFactors.Section4Conditions
+replaying TightCycleFactors.Design
+replaying TightCycleFactors.Exchange
+replaying TightCycleFactors.StageWeightLaw
+replaying TightCycleFactors.StageRecoverSetup
+replaying TightCycleFactors.Section5Frame
+replaying TightCycleFactors.StageSparseDesign
+replaying TightCycleFactors.KSpan
+replaying TightCycleFactors.FinProb
+replaying TightCycleFactors.StagePlacements
+replaying TightCycleFactors.StageThinFamily
+replaying TightCycleFactors.KOrbit
+replaying TightCycleFactors.StageExcStep
+replaying TightCycleFactors.StageThinRound
+replaying TightCycleFactors.StageLine
+replaying TightCycleFactors.Section8b
+replaying TightCycleFactors.StageWeightTypes
+replaying TightCycleFactors.Section1
+replaying TightCycleFactors.StageSwap
+replaying TightCycleFactors.StageThinPerturb
+replaying TightCycleFactors.KOrbitAtoms
+replaying TightCycleFactors.Section3
+replaying TightCycleFactors.Section5Stage2
+replaying TightCycleFactors.StageExcAssemble
+replaying TightCycleFactors.StageSparse
+replaying TightCycleFactors.Completion
+replaying TightCycleFactors.KExt
+replaying TightCycleFactors.Main
+replaying TightCycleFactors
+
+Process exit code: 0
