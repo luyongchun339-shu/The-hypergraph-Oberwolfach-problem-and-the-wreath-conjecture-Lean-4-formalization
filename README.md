@@ -2,7 +2,7 @@
 
 A [Lean 4](https://lean-lang.org/) / [Mathlib](https://github.com/leanprover-community/mathlib4) formalization of the paper
 
-> Liangdong Fan and Yongchun Lu, *Decomposing complete hypergraphs into tight cycle factors*.
+> Liangdong Fan and Yongchun Lu, *The hypergraph Oberwolfach problem and the wreath conjecture*.
 
 The paper settles the hypergraph Oberwolfach problem for large orders. For every fixed `k ≥ 3` and every sufficiently large `n` such that `n` divides `C(n, k)`, the complete `k`-uniform hypergraph on `n` vertices can be decomposed into any prescribed list of `C(n, k)/n` tight cycle factors whose cycles all have length at least `k + 2`. This confirms a conjecture of Ehard and Joos, and in particular the conjecture of Bailey and Stevens on decompositions into tight Hamilton cycles. The paper also proves the wreath conjecture of Baranyai and Katona for every fixed `k ≥ 3` and all sufficiently large `n`.
 
